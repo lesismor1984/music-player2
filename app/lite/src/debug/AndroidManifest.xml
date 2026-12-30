@@ -3,18 +3,6 @@
     xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application tools:ignore="MissingApplicationIcon">
-
-        <!--fixes adb idea activity restart-->
-        <activity-alias
-            android:name="com.github.anrimian.musicplayer.lite.ui.main.MainActivity"
-            android:targetActivity="com.github.anrimian.musicplayer.ui.main.MainActivity"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity-alias>
-
     </application>
 
 </manifest>
