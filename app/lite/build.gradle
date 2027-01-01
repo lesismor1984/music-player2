@@ -27,7 +27,7 @@ android {
 
         applicationId 'com.randomusic.recordplayer0'
         versionCode 181
-        versionName "26.12.31"
+        versionName "27.01.01"
         testInstrumentationRunner config.testInstrumentationRunner
         testApplicationId "${applicationId}.test"
         base.archivesName = "$applicationId-v$versionName-b$versionCode"
